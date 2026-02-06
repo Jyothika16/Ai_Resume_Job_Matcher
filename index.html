@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Resume Job Matcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Resume–Job Matcher</h1>
+
+    <form id="matchForm">
+      <label>Upload Resume (PDF)</label>
+      <input type="file" name="resume" id="resume" required>
+
+      <label>Job Description</label>
+      <textarea name="jobDescription" id="jobDescription" placeholder="Paste Job Description" required></textarea>
+
+      <button type="submit">Analyze</button>
+    </form>
+
+    <div id="result">
+      <h2>Result</h2>
+
+      <p><strong>Match Score:</strong> <span id="matchScore">--</span>%</p>
+      <p><strong>Shortlist Chance:</strong> <span id="shortlistChance">--</span>%</p>
+
+      <h3>Matched Skills</h3>
+      <ul id="matchedSkills"></ul>
+
+      <h3>Skills to Improve</h3>
+      <ul id="missingSkills"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
